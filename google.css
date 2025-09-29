@@ -1,0 +1,53 @@
+.main {
+    display: block;
+    margin-top : 100px;
+}
+
+.logo {
+    width : 300px;
+    display : block;
+    margin-left : auto;
+    margin-right : auto;
+    margin-top : 15px;
+    margin-bottom : 15px;
+}
+
+.search {
+    width : 400px;
+    display : block;
+    margin-left : auto;
+    margin-right : auto;
+    border : 1px solid rgb(206, 206, 206);
+    border-radius : 24px;
+    line-height : 24px;
+    padding-top : 10px;
+    padding-bottom : 10px;
+    padding-left : 20px;
+    padding-right : 20px;
+}
+
+.search:focus {
+    box-shadow : 0 0 5px gray;
+    outline : none;
+}
+
+.btn {
+    margin-top : 20px;
+    margin-bottom : 20px;
+    margin-left : 5px;
+    margin-right : 5px;
+    background-color: rgb(238, 238, 238);
+    border : none;
+    border-radius : 10px;
+    padding : 5px 10px;
+}
+
+.btn:hover {
+    box-shadow : 0 0 5px gray;
+    cursor: pointer;
+}
+
+.nav {
+    display : flex;
+    justify-content: center;
+}

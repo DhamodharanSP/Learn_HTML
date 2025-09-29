@@ -1,0 +1,23 @@
+body {
+    margin : 0;
+}
+
+.saffron {
+    height : 100px;
+    background-color : orangered;
+}
+
+.blue {
+    height : 80px;
+    width: 80px;
+    background-color: blue;
+    border-radius: 50%;
+    margin: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.green {
+    height : 100px;
+    background-color : green;
+}

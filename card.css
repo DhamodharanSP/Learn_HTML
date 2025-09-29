@@ -1,0 +1,58 @@
+.card {
+    display: flex;
+    width : 500px;
+    height: 260px;
+    background-color: rgb(187, 147, 240);
+    margin-left : auto;
+    margin-right :  auto;
+    margin-top : 50px;
+    border : 2px solid rgb(137, 137, 137);
+    border-radius : 10px;
+    border-bottom : 5px solid rgb(202, 0, 253);
+    padding : 5px;
+}
+
+.para {
+    padding : 20px;
+}
+
+.profile {
+    padding : 10px;
+    width : 150px;
+    border-radius: 20px;
+}
+
+.details {
+    padding : 10px;
+}
+
+.details h3 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.details p {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.role-selection {
+    background-color: rgb(244, 226, 144);
+    border-radius: 8px;
+    display: block;
+    border : 2px solid rgb(202, 0, 253);
+    padding : 5px;
+}
+
+.role {
+    font-size: large;
+    font-weight: bold;
+    margin : 5px 0px 0px 10px;
+
+}
+
+.roles {
+    display: flex;
+    justify-content: space-evenly;
+    margin : 0;
+}

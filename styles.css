@@ -1,0 +1,10 @@
+h1 {
+    color : goldenrod;
+    margin : 20px;
+    text-align : center;
+}
+
+input {
+    margin : 5px;
+    border-radius : 10px;
+}
